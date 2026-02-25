@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Propose</title>
+    <!-- Adding Favicon -->
+    <link rel="shortcut icon" type="image/jpg" href="heart.png"/>
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-BmbxuPwQa2lc/FVzBcNJ7UAyJxM6wuqIj61tLrc4wSX0szH/Ev+nYRRuWlolflfl" crossorigin="anonymous">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <audio id="backgroundMusic" loop autoplay>
+        <source src="song.mp3" type="audio/mp3">
+        Your browser does not support the audio element.
+    </audio>
+
+    <div class="floating-hearts">
+        <!-- Hearts will be added dynamically -->
+    </div>
+    <div class="main-container">
+        <!-- Initial View -->
+        <div id="initialView" class="view-section">
+            <div class="starry-text">
+                <h2>Saw a cute star today... ✨</h2>
+                <h3>Wanna have a look? 👀</h3>
+                <button onclick="showGallery()" class="cute-btn">Yes, please! 💫</button>
+            </div>
+        </div>
+
+        <!-- Gallery View -->
+        <div id="galleryView" class="view-section" style="display: none;">
+            <div class="gallery-container">
+                <div class="media-slider">
+                    <!-- Photos -->
+                    <div class="slide">
+                        <img src="./saloni.jpeg" alt="Star" class="media-item photo-item">
+                    </div>
+                    <div class="slide">
+                        <img src="./saloni2.jpeg" alt="Star" class="media-item photo-item">
+                    </div>
+                    <!-- Video -->
+                    <div class="slide">
+                        <video class="media-item video-item" playsinline autoplay muted loop>
+                            <source src="./salonivideo.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+                <!-- Navigation Dots -->
+                <div class="slider-nav">
+                    <div class="nav-dot active"></div>
+                    <div class="nav-dot"></div>
+                    <div class="nav-dot"></div>
+                </div>
+                <button onclick="showProposal()" class="cute-btn hidden" id="nextButton">
+                    Can I ask you something? 💝
+                </button>
+            </div>
+        </div>
+
+        <!-- Final Proposal View -->
+        <div id="proposalView" class="view-section" style="display: none;">
+            <div class="d-flex justify-content-center">
+                <lottie-player src="https://assets10.lottiefiles.com/private_files/lf30_mywfoph1.json" background="transparent" speed="1" style="width: 300px; height: 300px;" loop autoplay></lottie-player>
+            </div>
+            <h1>Do you love me? 🥰</h1>
+            <div class="button-container">
+                <button onclick="propose()" class="btn btn-primary">Yes!</button>
+                <button onclick="showNoMessage()" class="btn btn-primary no-btn">No</button>
+            </div>
+        </div>
+
+        <!-- Final Message -->
+        <div id="showMessage" class="view-section" style="display: none;">
+            <lottie-player src="https://assets1.lottiefiles.com/packages/lf20_utsfwa3k.json" background="transparent" speed="1" style="width: 300px; height: 300px;" loop autoplay></lottie-player>
+            <h1 class="ml6">
+                <span class="text-wrapper">
+                    <span class="letters">Thank you! 💖</span>
+                </span>
+            </h1>
+        </div>
+
+        <!-- No Message -->
+        <div id="noMessage" class="view-section" style="display: none;">
+            <lottie-player src="https://assets9.lottiefiles.com/packages/lf20_8wREpI.json" background="transparent" speed="1" style="width: 300px; height: 300px;" loop autoplay></lottie-player>
+            <h1 class="sad-text">Hat me bhi nhi karta </h1>
+            <button onclick="goBackToProposal()" class="cute-btn">Let me think again ❤️</button>
+        </div>
+    </div>
+    <!-- <footer class="position-absolute top-100 start-50 translate-middle">Made with 💝 love by <a href="">Mujahid</a> <footer> -->
+
+
+
+    <!-- LottieFiles CDN -->
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+    <!-- Bootstrap JS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/js/bootstrap.bundle.min.js" integrity="sha384-b5kHyXgcpbZJO/tY9Ul7kGkf1S0CWuKcCD38l8YkeH8z8QjE0GmW1gYU5S9FOnJ0" crossorigin="anonymous"></script>
+    <!-- Anim JS CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/2.0.2/anime.min.js"></script>
+    <!-- Custom JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>

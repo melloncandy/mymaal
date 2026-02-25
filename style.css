@@ -1,0 +1,506 @@
+html {
+  height: 100%;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(45deg, #ff69b4, #ff1493);
+  position: relative;
+  overflow: hidden;
+  animation: gradientBG 15s ease infinite;
+}
+h1 {
+  text-align: center;
+  color: white;
+  font-size: 72px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.btn {
+  color: gray;
+  background-color: white;
+  border: none;
+  border-radius: 50px;
+  width: 200px;
+  height: 50px;
+  margin: 25px 10px;
+  font-weight: bold;
+}
+.btn:hover {
+  background-color: #ff4690;
+  border: 2px solid white;
+}
+@media (max-width: 1148px) {
+  h1 {
+    font-size: 50px;
+  }
+  .btn {
+    width: 150px;
+    height: 40px;
+  }
+}
+@media (max-width: 795px) {
+  h1 {
+    font-size: 40px;
+  }
+}
+#showMessage {
+  display: none;
+}
+#showMessage h1 {
+  font-size: 50px;
+}
+/* Animate Text */
+.ml6 {
+  position: relative;
+}
+
+.ml6 .text-wrapper {
+  position: relative;
+  display: inline-block;
+  padding-top: 0.2em;
+  padding-right: 0.05em;
+  padding-bottom: 0.1em;
+  overflow: hidden;
+}
+
+.ml6 .letter {
+  display: inline-block;
+  line-height: 1em;
+}
+
+/* Footer */
+footer {
+  color: #fff;
+}
+footer a {
+  color: white;
+  text-decoration: none;
+}
+
+.main-container {
+    position: relative;
+    z-index: 1;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(15px);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 30px;
+    padding: 30px;
+    box-shadow: 0 8px 32px rgba(255,105,180,0.2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.view-section {
+    text-align: center;
+    padding: 20px;
+    max-width: 100%;
+}
+
+.starry-text h2 {
+    font-size: 3em;
+    color: white;
+    margin-bottom: 30px;
+    text-shadow: 0 0 15px rgba(255,182,193,0.8);
+    font-family: 'Arial', sans-serif;
+    animation: pulse 2s infinite;
+}
+
+.starry-text h3 {
+    font-size: 2.2em;
+    color: white;
+    margin-bottom: 40px;
+    text-shadow: 0 0 10px rgba(255,182,193,0.6);
+    font-family: 'Arial', sans-serif;
+    animation: float 3s ease-in-out infinite;
+}
+
+.cute-btn {
+    background: rgba(255,255,255,0.95);
+    border: none;
+    border-radius: 25px;
+    padding: clamp(10px, 3vw, 20px) clamp(15px, 5vw, 35px);
+    font-size: clamp(0.9rem, 3.5vw, 1.3rem);
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    margin: 10px auto;
+    color: #ff41f7;
+    box-shadow: 0 5px 15px rgba(255,105,180,0.3);
+    position: relative;
+    overflow: hidden;
+    width: min(85%, 280px);
+    display: block;
+    text-align: center;
+    word-wrap: break-word;
+    line-height: 1.2;
+}
+
+.button-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: clamp(5px, 2vw, 10px);
+    flex-wrap: wrap;
+    padding: clamp(5px, 2vw, 10px);
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.btn {
+    padding: clamp(8px, 2vw, 12px) clamp(12px, 3vw, 25px);
+    font-size: clamp(0.8rem, 2.5vw, 1.1rem);
+    min-width: min(40%, 130px);
+    border-radius: 20px;
+    white-space: nowrap;
+}
+
+/* Media queries for different screen sizes */
+@media (max-width: 480px) {
+    .cute-btn {
+        width: 92%;
+        padding: clamp(8px, 2.5vw, 15px) clamp(12px, 4vw, 25px);
+        margin: 8px auto;
+        font-size: clamp(0.85rem, 3vw, 1.1rem);
+    }
+    
+    .button-container {
+        padding: 3px;
+        gap: 6px;
+    }
+    
+    .btn {
+        min-width: 110px;
+        padding: 10px 18px;
+    }
+}
+
+@media (max-width: 360px) {
+    .cute-btn {
+        width: 94%;
+        padding: 8px 15px;
+        font-size: clamp(0.8rem, 2.8vw, 1rem);
+        margin: 6px auto;
+    }
+    
+    .btn {
+        min-width: 95px;
+        padding: 8px 12px;
+        font-size: 0.85rem;
+    }
+}
+
+@media (max-width: 320px) {
+    .cute-btn {
+        width: 96%;
+        padding: 6px 12px;
+        font-size: 0.8rem;
+    }
+    
+    .btn {
+        min-width: 90px;
+        padding: 6px 10px;
+        font-size: 0.8rem;
+    }
+}
+
+/* Update hover effects for touch devices */
+@media (hover: hover) {
+    .cute-btn:hover {
+        transform: scale(1.03) translateY(-1px);
+        box-shadow: 0 8px 25px rgba(255,105,180,0.4);
+        background: linear-gradient(45deg, #ff69b4, #ff1493);
+        color: white;
+    }
+}
+
+/* For touch devices */
+@media (hover: none) {
+    .cute-btn:active {
+        transform: scale(0.98);
+        background: linear-gradient(45deg, #ff69b4, #ff1493);
+        color: white;
+    }
+}
+
+/* Ensure button text stays within bounds */
+#nextButton {
+    white-space: normal;
+    height: auto;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cute-btn::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    z-index: -1;
+    background: linear-gradient(45deg, #ff69b4, #ff1493, #ff69b4);
+    border-radius: 32px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.cute-btn:hover::before {
+    opacity: 1;
+}
+
+.gallery-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.photo-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.photo-item {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    margin: 0 auto;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.5s ease;
+    object-position: center;
+}
+
+.photo-item.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.hidden {
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+.visible {
+    opacity: 1;
+    transform: translateY(0);
+    transition: all 0.5s ease;
+}
+
+@media (max-width: 768px) {
+    .starry-text h2 {
+        font-size: 2em;
+    }
+    .starry-text h3 {
+        font-size: 1.5em;
+    }
+    .photo-item {
+        max-width: 300px;
+    }
+}
+
+/* Slider Styles */
+.media-slider {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+    display: flex;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+}
+
+.slide {
+    min-width: 100%;
+    scroll-snap-align: start;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.media-item {
+    width: 100%;
+    max-width: 400px;
+    height: 400px;
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+    opacity: 0;
+    transform: scale(0.8);
+    transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+    object-fit: cover;
+    border: 4px solid rgba(255, 255, 255, 0.8);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.1),
+                0 0 0 4px rgba(255, 192, 203, 0.3);
+}
+
+.media-item.visible {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.video-item {
+    max-height: 500px;
+    object-fit: cover;
+}
+
+/* Navigation Dots */
+.slider-nav {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.nav-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.5);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.nav-dot.active {
+    background: white;
+    transform: scale(1.2);
+}
+
+/* Swipe Animation */
+@keyframes slideIn {
+    from {
+        transform: translateX(100%) scale(0.8) rotate(5deg);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0) scale(1) rotate(0deg);
+        opacity: 1;
+    }
+}
+
+.slide-in {
+    animation: slideIn 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+/* Add animated hearts background */
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: 
+        radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.2) 0%, transparent 20%),
+        radial-gradient(circle at 80% 80%, rgba(255, 255, 255, 0.2) 0%, transparent 20%);
+    animation: sparkle 4s ease-in-out infinite;
+    pointer-events: none;
+}
+
+/* Floating hearts */
+.floating-hearts {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.heart {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: rgba(255, 105, 180, 0.8);
+    transform: rotate(45deg);
+    animation: floatHeart 6s ease-in infinite;
+}
+
+.heart::before,
+.heart::after {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: rgba(255, 105, 180, 0.8);
+}
+
+.heart::before {
+    left: -10px;
+}
+
+.heart::after {
+    top: -10px;
+}
+
+/* Animations */
+@keyframes sparkle {
+    0%, 100% { opacity: 0.5; }
+    50% { opacity: 1; }
+}
+
+@keyframes floatHeart {
+    0% {
+        transform: rotate(45deg) translateY(0) scale(0);
+        opacity: 0;
+    }
+    20% {
+        opacity: 0.8;
+    }
+    100% {
+        transform: rotate(45deg) translateY(-1000px) scale(1);
+        opacity: 0;
+    }
+}
+
+.no-btn:hover {
+    background-color: #ff6b6b !important;
+    color: white !important;
+}
+
+.sad-text {
+    font-size: 2em !important;
+    color: #ff6b6b;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+    margin: 20px 0;
+}
+
+#noMessage {
+    display: none;
+}
+
+/* Add hover effect */
+.media-item:hover {
+    transform: scale(1.02);
+    box-shadow: 0 12px 40px rgba(0,0,0,0.2),
+                0 0 0 6px rgba(255, 192, 203, 0.4);
+}
+
+/* Add new animations */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0); }
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
