@@ -1,1 +1,2 @@
 # mymaal
+mymaal.netlify.app
